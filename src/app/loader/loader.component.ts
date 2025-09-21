@@ -1,4 +1,5 @@
 import { Component, Input, OnInit } from '@angular/core';
+import { randomInt } from 'crypto';
 
 @Component({
   selector: 'app-loader',
@@ -11,6 +12,7 @@ export class LoaderComponent implements OnInit {
 
   @Input() isLoading: boolean = true;
   progress: number = 0;
+  loadingTime: number = 300;
 
   ngOnInit() {
     if(this.isLoading){
@@ -21,16 +23,13 @@ export class LoaderComponent implements OnInit {
   startLoading() {
     const interval = setInterval(()=>{
       if(this.progress<100){
-        this.progress+=5;
+        this.progress+=this.progress+Math.floor(Math.random()*7);
       }
       else{
         clearInterval(interval);
-      }
-
-      if(this.progress == 100){
         this.isLoading = false;
       }
-    },600)
+    },this.loadingTime)
   }
 
 }

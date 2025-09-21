@@ -9,6 +9,39 @@
     justify-content: center;
     align-items: center;
     z-index: 9999;
-    font-family: 'Coral Pixels', serif;
-
+    perspective: 800px;
 }
+
+.class-loader {
+    font-family: 'Amarante', serif;
+    /* "Moon Dance", cursive; */
+    font-size: 30px;
+    align-items: center;
+    animation: fadeout 3s ease forwards;
+}
+
+@keyframes fadeout {
+    from {
+    transform: scale(1) translateZ(0);
+    opacity: 1;
+  }
+  to {
+    transform: scale(0.2) translateZ(-400px);
+    opacity: 0;
+  }
+}
+
+.loader_start_text {
+    
+    /* font-size: medium; */
+    display: inline-block;
+}
+
+.loader_end_text {
+    display: inline-block;
+}
+
+.load {
+    font-family: 'Coral Pixels', serif;
+}
+
