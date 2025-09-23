@@ -1,0 +1,44 @@
+.home {
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    /* width: 100vw;     
+    height: 100vh;     */
+    display: flex;
+    /* z-index: -1; */
+    perspective: 800px;
+    margin: 0;
+}
+
+
+
+.heading {
+    color: black;
+    font-family: 'Amarante', serif;
+    font-weight: bolder;
+}
+
+.title {
+    justify-content: flex-start;
+    font-size: 120px;
+}
+
+.name {
+    font-size: 100px;
+}
+
+.navBar{
+    padding-left: 700px;
+    position: absolute;
+    align-items: end;
+    width: 50px !important;
+}
+
+br {
+    
+}
+
+.navBar :hover {
+    transform: skew(90deg);
+}
